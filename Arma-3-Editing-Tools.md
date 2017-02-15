@@ -1,6 +1,3 @@
-# Arma 3 Editing Tools
-***
-
 ## Poseidon Editor
 ![](http://www.armaholic.com/datas/users/280_801aa157dbb2cf36_4.jpg)
 
